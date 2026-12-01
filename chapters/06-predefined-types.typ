@@ -549,7 +549,7 @@ All instances of `Functor` defined in the Prelude satisfy these laws.
 
 Prelude provides operator `(<$>)`, which is an infix alias for `fmap`.
 
-=== The Applicative class
+=== The Applicative Class
 
 ```haskell
 class  (Functor f) => Applicative f  where
