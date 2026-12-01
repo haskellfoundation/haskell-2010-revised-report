@@ -553,16 +553,16 @@ The Prelude also provides the operator `(<$>)`, which is an infix alias for `fma
 
 ```haskell
 class  (Functor f) => Applicative f  where
-    (<*>)   :: f (a -> b) -> f a -> f b
     pure    :: a -> f a
+    (<*>)   :: f (a -> b) -> f a -> f b
     liftA2  :: (a -> b -> c) -> f a -> f b -> f c
-    (<*)    :: f a -> f b -> f a
     (*>)    :: f a -> f b -> f b
+    (<*)    :: f a -> f b -> f a
 
     (<*>)         = liftA2 id
     liftA2 f x y  = f <$> x <*> y
-    u <* v        = liftA2 const u v
     u *> v        = (id <$ u) <*> v
+    u <* v        = liftA2 const u v
 ```
 The `Applicative` class is used for functors with application semantics.
 `pure` embeds a pure expression.

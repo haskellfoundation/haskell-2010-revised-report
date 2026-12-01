@@ -96,7 +96,7 @@ module Prelude
     -- ** Monads and functors
     Functor (fmap, (<$)),
     (<$>),
-    Applicative (pure, (<*>), liftA2, (<*), (*>)),
+    Applicative (pure, (<*>), liftA2, (*>), (<*)),
     Monad ((>>=), (>>), return),
     MonadFail (fail),
     mapM,
