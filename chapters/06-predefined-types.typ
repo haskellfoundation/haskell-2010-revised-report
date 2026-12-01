@@ -547,7 +547,7 @@ class default, but may implement it more efficiently.
 
 All instances of `Functor` defined in the Prelude satisfy these laws.
 
-Prelude provides operator `(<$>)`, which is an infix alias for `fmap`.
+The Prelude also provides the operator `(<$>)`, which is an infix alias for `fmap`.
 
 === The Applicative Class
 
