@@ -123,6 +123,7 @@ class (Applicative m) => Monad m where
   -- | Sequentially compose two actions, discarding any value produced by the first, like sequencing
   -- operators (such as the semicolon) in imperative languages.
   (>>) :: m a -> m b -> m b
+  m >> k = m >>= \_ -> k
 
   -- | Inject a value into the monadic type (defaults to `pure`).
   return :: a -> m a
